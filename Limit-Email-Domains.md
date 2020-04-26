@@ -1,3 +1,5 @@
+# Limit Email Domains (Accept only particular Domains) in Fluent Forms Form Submission
+
 This snippet will for your emails field where You can limit the specific domain emails as valid
 Please check both available snippet and use which is applicable for you.
 
