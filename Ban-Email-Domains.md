@@ -11,7 +11,7 @@ Don't forget to change the values where it mentioned
  */
 add_filter('fluentform_validate_input_item_input_email', function ($error, $field, $formData, $fields, $form) {
     /*
-     * add your accepted domains here
+     * add your not accepted domains here
      * The mentioned domains will be failed to submit the form
      */
     $invalidDomains = ['gmail.com', 'hotmail.com', 'test.com']; // You may change here
@@ -41,7 +41,7 @@ add_filter('fluentform_validate_input_item_input_email', function ($error, $fiel
  */
 add_filter('fluentform_validate_input_item_input_email', function ($error, $field, $formData, $fields, $form) {
     /*
-     * add your accepted domains here
+     * add your not accepted domains here
      * The mentioned domains will be failed to submit the form
      */
     // You may change the following 3 lines
